@@ -1,0 +1,18 @@
+{
+  "dependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/react": "^19.3.4",
+    "lucide-react": "^1.94.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.4"
+  },
+  "name": "ai-edit-studio",
+  "private": true,
+  "scripts": {
+    "build": "tsc --noEmit --jsx react-jsx --target es2022 --moduleResolution bundler --module esnext --skipLibCheck main.tsx vite-env.d.ts && vite build",
+    "test": "node ui-test.mjs"
+  }
+}

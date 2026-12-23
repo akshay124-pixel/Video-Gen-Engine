@@ -1,0 +1,114 @@
+{
+  "source": "Mole_Short_FINAL.mp4",
+  "measured": {
+    "duration": 45.133,
+    "size": [
+      1080,
+      1920
+    ],
+    "fps": 30.0,
+    "sceneThreshold": 0.25,
+    "cuts": [
+      {
+        "time": 4.633,
+        "score": 0.442
+      },
+      {
+        "time": 10.3,
+        "score": 0.684
+      },
+      {
+        "time": 12.267,
+        "score": 0.647
+      },
+      {
+        "time": 14.7,
+        "score": 0.438
+      },
+      {
+        "time": 17.033,
+        "score": 0.347
+      },
+      {
+        "time": 30.933,
+        "score": 1.0
+      },
+      {
+        "time": 34.267,
+        "score": 0.618
+      },
+      {
+        "time": 37.067,
+        "score": 0.609
+      },
+      {
+        "time": 41.8,
+        "score": 0.582
+      }
+    ],
+    "shotCount": 10,
+    "meanShotSeconds": 4.51,
+    "medianShotSeconds": 3.33,
+    "shortestShot": 1.967,
+    "loudness": {
+      "integratedLUFS": -13.9,
+      "truePeakDBFS": -2.6,
+      "rangeLU": 3.1
+    },
+    "palette": [
+      {
+        "hex": "#020609",
+        "share": 0.272
+      },
+      {
+        "hex": "#081016",
+        "share": 0.264
+      },
+      {
+        "hex": "#454441",
+        "share": 0.146
+      },
+      {
+        "hex": "#1B2121",
+        "share": 0.114
+      },
+      {
+        "hex": "#69796C",
+        "share": 0.111
+      },
+      {
+        "hex": "#CBBBA0",
+        "share": 0.093
+      }
+    ],
+    "meanBrightness": 48.9,
+    "motionEnergy": 41.23
+  },
+  "inferred": [
+    {
+      "key": "pacing",
+      "value": "moderate",
+      "confidence": 0.8,
+      "basis": "mean shot 4.51s over 10 shots"
+    },
+    {
+      "key": "accent",
+      "value": "#1CE688",
+      "confidence": 0.6000000000000001,
+      "basis": "most frequent saturated bright colour (captions/graphics)"
+    },
+    {
+      "key": "darkTheme",
+      "value": true,
+      "confidence": 0.75,
+      "basis": "mean luma 48.9"
+    },
+    {
+      "key": "loudnessTarget",
+      "value": -14,
+      "confidence": 0.95,
+      "basis": "EBU R128 integrated loudness"
+    }
+  ],
+  "note": "Measured values come from FFmpeg/numpy. Inferred values are estimates with stated confidence; no similarity score is computed."
+}

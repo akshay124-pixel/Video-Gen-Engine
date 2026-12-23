@@ -1,0 +1,68 @@
+{
+  "AgentsRoom_V5_FINAL": {
+    "accentMedianRGB": [
+      87,
+      225,
+      142
+    ],
+    "rmsDBpercentiles": [
+      -22.03,
+      -16.44,
+      -10.6
+    ],
+    "attackCandidatesSeconds": [
+      6.8,
+      14.2,
+      18.25,
+      20.55,
+      20.1,
+      9.95,
+      10.15
+    ],
+    "quietFraction": 0.0011
+  },
+  "Mole_Short_FINAL": {
+    "accentMedianRGB": [
+      42,
+      218,
+      136
+    ],
+    "rmsDBpercentiles": [
+      -27.71,
+      -14.5,
+      -10.31
+    ],
+    "attackCandidatesSeconds": [
+      21.35,
+      43.95,
+      5.6,
+      44.15,
+      6.7,
+      13.6,
+      11.8
+    ],
+    "quietFraction": 0.0
+  },
+  "StartNowHQ_Short_FINAL": {
+    "accentMedianRGB": [
+      116,
+      119,
+      212
+    ],
+    "rmsDBpercentiles": [
+      -27.33,
+      -14.12,
+      -10.38
+    ],
+    "attackCandidatesSeconds": [
+      32.95,
+      11.8,
+      4.7,
+      3.3,
+      38.1,
+      17.5,
+      16.5
+    ],
+    "quietFraction": 0.0
+  }
+}

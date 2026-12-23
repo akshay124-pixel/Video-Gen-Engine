@@ -1,0 +1,18 @@
+.cache/
+.speech/
+.venv/
+node_modules/
+studio-data/
+models/
+__pycache__/
+*.log
+.env
+dist/
+demo/
+*.part
+.claude/settings.local.json
+
+# Private reference videos and frames taken from them. Never publish these.
+Samples/
+reference_analysis/contact_sheets/
+reference_analysis/**/*.jpg

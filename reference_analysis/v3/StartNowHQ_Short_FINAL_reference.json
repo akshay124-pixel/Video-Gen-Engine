@@ -1,0 +1,106 @@
+{
+  "source": "StartNowHQ_Short_FINAL.mp4",
+  "measured": {
+    "duration": 39.167,
+    "size": [
+      1080,
+      1920
+    ],
+    "fps": 30.0,
+    "sceneThreshold": 0.25,
+    "cuts": [
+      {
+        "time": 1.8,
+        "score": 0.298
+      },
+      {
+        "time": 1.833,
+        "score": 0.277
+      },
+      {
+        "time": 15.367,
+        "score": 0.298
+      },
+      {
+        "time": 24.467,
+        "score": 0.29
+      },
+      {
+        "time": 24.5,
+        "score": 0.305
+      },
+      {
+        "time": 24.533,
+        "score": 0.298
+      },
+      {
+        "time": 36.767,
+        "score": 0.31
+      }
+    ],
+    "shotCount": 5,
+    "meanShotSeconds": 7.81,
+    "medianShotSeconds": 9.1,
+    "shortestShot": 1.8,
+    "loudness": {
+      "integratedLUFS": -14.0,
+      "truePeakDBFS": -1.5,
+      "rangeLU": 2.0
+    },
+    "palette": [
+      {
+        "hex": "#05080B",
+        "share": 0.352
+      },
+      {
+        "hex": "#101319",
+        "share": 0.294
+      },
+      {
+        "hex": "#A58371",
+        "share": 0.106
+      },
+      {
+        "hex": "#2C2C37",
+        "share": 0.102
+      },
+      {
+        "hex": "#5F5457",
+        "share": 0.091
+      },
+      {
+        "hex": "#B1B8C4",
+        "share": 0.055
+      }
+    ],
+    "meanBrightness": 46.9,
+    "motionEnergy": 40.84
+  },
+  "inferred": [
+    {
+      "key": "pacing",
+      "value": "slow",
+      "confidence": 0.8,
+      "basis": "mean shot 7.81s over 5 shots"
+    },
+    {
+      "key": "accent",
+      "value": "#4AADD1",
+      "confidence": 0.7030000000000001,
+      "basis": "most frequent saturated bright colour (captions/graphics)"
+    },
+    {
+      "key": "darkTheme",
+      "value": true,
+      "confidence": 0.75,
+      "basis": "mean luma 46.9"
+    },
+    {
+      "key": "loudnessTarget",
+      "value": -14,
+      "confidence": 0.95,
+      "basis": "EBU R128 integrated loudness"
+    }
+  ],
+  "note": "Measured values come from FFmpeg/numpy. Inferred values are estimates with stated confidence; no similarity score is computed."
+}
